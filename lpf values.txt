@@ -1,0 +1,7 @@
+subs - 20,lsub=14+l1+l1+c1+c1+lm,1.6
+gnd - same as sub pE
+50 ohm - 3.2,7 pE
+l1 - 0.414,2.47  pE
+c1 - 11.12,5.52  pE
+lm - 0.414,7.997 pE
+box - 60, lsub*3,16 (radiation)
